@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg"
+    android:fillViewport="true">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="20dp">
+
+        <!-- Title -->
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Report Stray Animal"
+            android:textColor="#FFFFFF"
+            android:textSize="26sp"
+            android:textStyle="bold|italic"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="30dp" />
+
+        <!-- Location EditText -->
+        <EditText
+            android:id="@+id/etLocation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/tvTitle"
+            android:layout_marginTop="40dp"
+            android:hint="Tap to get current location"
+            android:backgroundTint="#FFFFFF"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#CCCCCC"
+            android:focusable="false" />
+
+        <!-- Date Picker -->
+        <EditText
+            android:id="@+id/etDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/etLocation"
+            android:layout_marginTop="20dp"
+            android:hint="Select Date"
+            android:backgroundTint="#FFFFFF"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#CCCCCC"
+            android:focusable="false" />
+
+        <!-- Time Picker -->
+        <EditText
+            android:id="@+id/etTime"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/etDate"
+            android:layout_marginTop="20dp"
+            android:hint="Select Time"
+            android:backgroundTint="#FFFFFF"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#CCCCCC"
+            android:focusable="false" />
+
+        <!-- Spinner for Animal Type -->
+        <Spinner
+            android:id="@+id/spinnerAnimalType"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/etTime"
+            android:layout_marginTop="20dp"
+            android:backgroundTint="#FFFFFF" />
+
+        <!-- Checkbox for Injury -->
+        <CheckBox
+            android:id="@+id/chkInjured"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/spinnerAnimalType"
+            android:layout_marginTop="15dp"
+            android:text="Animal appears injured"
+            android:textColor="#FFFFFF" />
+
+        <!-- Situation EditText -->
+        <EditText
+            android:id="@+id/etSituation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/chkInjured"
+            android:layout_marginTop="20dp"
+            android:hint="Describe the situation"
+            android:backgroundTint="#FFFFFF"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#CCCCCC"
+            android:inputType="textMultiLine"
+            android:minLines="4"
+            android:gravity="top" />
+
+        <!-- Upload Photo Button -->
+        <Button
+            android:id="@+id/btnUploadPhoto"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/etSituation"
+            android:layout_marginTop="20dp"
+            android:text="Upload / Capture Photo"
+            android:backgroundTint="#FFB74D"
+            android:textColor="#000" />
+
+        <!-- Image Preview -->
+        <ImageView
+            android:id="@+id/imgPreview"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:layout_below="@id/btnUploadPhoto"
+            android:layout_marginTop="15dp"
+            android:scaleType="centerCrop"
+            android:visibility="gone"
+            android:background="#33000000"
+            android:contentDescription="Uploaded Photo Preview" />
+
+        <!-- Map Preview -->
+        <ImageView
+            android:id="@+id/imgMapPreview"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:layout_below="@id/imgPreview"
+            android:layout_marginTop="15dp"
+            android:scaleType="centerCrop"
+            android:visibility="gone"
+            android:background="#33000000"
+            android:contentDescription="Map Preview" />
+
+        <!-- Submit Report Button -->
+        <Button
+            android:id="@+id/btnSubmitReport"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/imgMapPreview"
+            android:layout_marginTop="25dp"
+            android:text="Submit Report"
+            android:backgroundTint="#FFB74D"
+            android:textColor="#000" />
+
+    </RelativeLayout>
+</ScrollView>

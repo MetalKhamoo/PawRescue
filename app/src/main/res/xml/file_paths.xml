@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- 📸 This allows images to be saved and accessed in app-specific storage -->
+    <external-files-path
+        name="images"
+        path="Pictures" />
+
+    <!-- 🗃 If you also want gallery access (optional) -->
+    <external-path
+        name="external_images"
+        path="." />
+
+</paths>

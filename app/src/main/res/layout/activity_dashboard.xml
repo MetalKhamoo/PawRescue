@@ -1,0 +1,37 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg"
+    android:padding="20dp">
+
+    <TextView
+        android:id="@+id/title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Welcome to PawRescue!"
+        android:textSize="26sp"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold|italic"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="60dp" />
+
+    <Button
+        android:id="@+id/btnReport"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Report Stray Animal"
+        android:textColor="#000"
+        android:backgroundTint="#FFB74D"
+        android:layout_below="@id/title"
+        android:layout_marginTop="60dp" />
+
+    <Button
+        android:id="@+id/btnLogout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Logout"
+        android:textColor="#000"
+        android:backgroundTint="#FFB74D"
+        android:layout_below="@id/btnReport"
+        android:layout_marginTop="30dp" />
+</RelativeLayout>
